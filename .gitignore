@@ -1,0 +1,9 @@
+node_modules
+.env
+.env.local
+.next
+*.tsbuildinfo
+backend/data/*.db
+backend/data/*.db-*
+backend/uploads/*
+!backend/uploads/.gitkeep

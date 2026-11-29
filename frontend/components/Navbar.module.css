@@ -1,0 +1,109 @@
+.nav {
+  background: #021221;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  height: 60px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.logoMark {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  background: #0073bb;
+  display: grid;
+  place-items: center;
+  font-size: 15px;
+}
+
+.links {
+  display: flex;
+  gap: 22px;
+  flex: 1;
+}
+
+.links a {
+  color: #c9d3dd;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.links a:hover {
+  color: #fff;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.signIn,
+.join {
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signIn {
+  color: #fff;
+  border: 1px solid #3a4d60;
+}
+
+.join {
+  background: #fff;
+  color: #021221;
+}
+
+@media (max-width: 700px) {
+  .links {
+    display: none;
+  }
+  .inner {
+    justify-content: space-between;
+  }
+}
+
+.signIn {
+  background: transparent;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.userName {
+  align-self: center;
+  color: #c9d3dd;
+  font-size: 13px;
+  margin-right: 4px;
+  white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+  .userName {
+    display: none;
+  }
+}
